@@ -18,7 +18,7 @@
 #define XPT2046_CLK   25
 #define XPT2046_CS    33
 
-// Calibration validée de ta dalle
+// Calibration validée de la dalle
 #define TOUCH_X_MIN   557
 #define TOUCH_X_MAX   3508
 #define TOUCH_Y_MIN   446
